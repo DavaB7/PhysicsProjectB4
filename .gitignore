@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large datasets and trained model weights (reproducible via scripts)
+data/*.npz
+data/*.npy
+data/*.pt
+data/*.pth
+data/*.ckpt
+
+# Accidental nested figure outputs
+experiments/figures/
+
+# LaTeX build artifacts (keep main.tex and report.pdf)
+report/*.aux
+report/*.bbl
+report/.blg
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.toc
